@@ -28,4 +28,4 @@ jobs:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
           SLACK_COLOR: ${{ job.status }}
           SLACK_TITLE: "Python-CI"
-          SLACK_MESSAGE: "Workflow '${{
+          SLACK_MESSAGE: "Workflow '${{ github.workflow }}' finished with status '${{ job.status }}' on branch '${{ github.ref_name }}'. Commit: '${{ github.sha }}'. Triggered by '${{ github.actor }}'."
